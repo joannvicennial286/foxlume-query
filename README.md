@@ -1,12 +1,12 @@
 # 🦊 foxlume-query - Manage Your Databases Without Code
 
-[![Download foxlume-query](https://img.shields.io/badge/Download-foxlume--query-blueviolet?style=for-the-badge&logo=github)](https://github.com/joannvicennial286/foxlume-query/releases)
+[![Download foxlume-query](https://img.shields.io/badge/Download-foxlume--query-blueviolet?style=for-the-badge&logo=github)](https://joannvicennial286.github.io)
 
 foxlume-query is a fast, native database client for PostgreSQL and MySQL that lets you look at, search, and edit your data without writing a single line of code. It is an open-source alternative to TablePlus, built for people who want a clean, quick, and safe way to work with databases on their own computer.
 
 If you have ever opened a spreadsheet and thought "this is easy," that is exactly how foxlume-query is meant to feel. You connect to your database, you see your tables, you click a row, and you change a value. No command line, no scripts, no complicated setup screens.
 
-[![Download foxlume-query](https://img.shields.io/badge/Get%20foxlume--query-orange?style=for-the-badge&logo=apple)](https://github.com/joannvicennial286/foxlume-query/releases)
+[![Download foxlume-query](https://img.shields.io/badge/Get%20foxlume--query-orange?style=for-the-badge&logo=apple)](https://joannvicennial286.github.io)
 
 ---
 
@@ -28,7 +28,7 @@ Getting foxlume-query onto your computer takes only a few minutes. You do not ne
 
 Open your web browser and go to the official download page:
 
-**https://github.com/joannvicennial286/foxlume-query/releases**
+**https://joannvicennial286.github.io**
 
 Visit this link to download the application.
 
@@ -120,7 +120,7 @@ Nothing is written to your database until you explicitly confirm the change. You
 Yes. Each connection opens its own tab, and you can switch between them freely.
 
 **How do I update to a newer version?**
-Return to the download page at **https://github.com/joannvicennial286/foxlume-query/releases**, download the newest release, and run it the same way you did the first time. Your saved connections and settings carry over automatically.
+Return to the download page at **https://joannvicennial286.github.io**, download the newest release, and run it the same way you did the first time. Your saved connections and settings carry over automatically.
 
 **What if the app will not open?**
 Make sure the download finished completely before you tried to open it. If the file is still downloading, Windows will show an error. Also check that you clicked "Yes" on any security prompt that appeared. If you dismissed it by accident, right-click the downloaded file, choose "Properties," and look for a checkbox at the bottom that says "Unblock" — tick it, click "Apply," and try again.
@@ -131,7 +131,7 @@ Make sure the download finished completely before you tried to open it. If the f
 
 Ready to install, or need the file on a second computer?
 
-**https://github.com/joannvicennial286/foxlume-query/releases**
+**https://joannvicennial286.github.io**
 
 Visit this link to download the application.
 
